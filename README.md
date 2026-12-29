@@ -1,4 +1,4 @@
-# Multiplayer Arena
+# NeonArena
 
 **Real-time browser multiplayer game built on an authoritative Node.js WebSocket server with zero-bundler client rendering.**
 
@@ -40,7 +40,7 @@ A lightweight, fast-paced multiplayer arena game playable directly in desktop an
 ## Project Structure
 
 ```text
-multiplayer/
+NeonArena/
 ├── client/
 │   ├── index.html
 │   ├── main.js
@@ -56,8 +56,8 @@ multiplayer/
 ## Local Setup
 
 ```bash
-git clone https://github.com/martincaross/multiplayer.git
-cd multiplayer
+git clone https://github.com/martincaross/NeonArena.git
+cd NeonArena
 npm run install
 npm start
 ```
